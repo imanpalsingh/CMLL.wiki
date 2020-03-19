@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the Wiki of <b>[CMLL : C++'s Machine Learning Library](https://github.com/imanpalsingh/CMLL)</b>
 
 ## Introduction
