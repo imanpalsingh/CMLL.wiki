@@ -10,13 +10,12 @@ Welcome to the Wiki of <b>[CMLL : C++'s Machine Learning Library](https://github
 3. [Structure](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#structure)<br>
     1. [The namespace hierarchy](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#the-namespace-hierarchy)
     2. [File organisation](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#file-organisation)
-4. [Functionalities](#)
-5. [Using CMLL](#)
+4. [Using CMLL](#)
    1. [Understanding the STORAGE type](#)
    2. [Data Handler module](#)
    3. [Numeric module](#)
    4. [Linear module](#)
    5. [Defined module](#)
    6. [Testing CMLL](#)
-6. [Future development](#)
-7. [Refernces](#)<br>
+5. [Future development](#)
+6. [Refernces](#)<br>
