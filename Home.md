@@ -10,12 +10,12 @@ Welcome to the Wiki of <b>[CMLL : C++'s Machine Learning Library](https://github
 3. [Structure](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#structure)<br>
     1. [The namespace hierarchy](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#the-namespace-hierarchy)
     2. [File organisation](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#file-organisation)
-4. [Using CMLL](#)
-   1. [Understanding the STORAGE type](#)
-   2. [Data Handler module](#)
-   3. [Numeric module](#)
-   4. [Linear module](#)
-   5. [Defined module](#)
-   6. [Testing CMLL](#)
-5. [Future development](#)
-6. [Refernces](#)<br>
+4. [Using CMLL](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL)
+   1. [Understanding the STORAGE type](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-storage-type)
+   2. [Data Handler module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   3. [Numeric module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   4. [Linear module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   5. [Defined module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   6. [Testing CMLL](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+5. [Future development](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+6. [Refernces](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)<br>
