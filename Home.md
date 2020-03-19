@@ -6,7 +6,7 @@ Welcome to the Wiki of <b>[CMLL : C++'s Machine Learning Library](https://github
 
 # Contents
 1. [Introduction](#)<br>
-1. [Requirements](#)<br>
+1. [Requirements](https://github.com/imanpalsingh/CMLL/wiki/Requirement-and-Structure#Requirements)<br>
 3. [Structure](#)<br>
     1. [The namespace hierarchy](#)
     2. [File organisation](#)
