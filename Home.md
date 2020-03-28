@@ -17,6 +17,7 @@ Welcome to the Wiki of <b>[CMLL : C++'s Machine Learning Library](https://github
    4. [Linear module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
    5. [Defined module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
    6. [Bayes module](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
-   7. [Testing CMLL](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   7. [Neighbor model](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
+   8. [Testing CMLL](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
 5. [Future development](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)
 6. [Refernces](https://github.com/imanpalsingh/CMLL/wiki/Using-CMLL#the-rest-of-the-wiki-which-includes-the-documentation-section-will-be-created-when-enough-modules-of-the-library-are-done)<br>
